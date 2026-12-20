@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.idea/
+data/
+models/
+mlruns/
+.env
+*.pyc
+.ruff_cache/
+.pytest_cache/
